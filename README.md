@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Greenfly provides a high‑performance content operations platform for sports, entertainment, brands and live events. It enables real‑time capture, AI‑powered organization, automated workflows and multi‑channel distribution, turning raw media into measurable revenue. The system supports massive scale, rapid content velocity, and detailed sponsorship reporting, serving leagues, teams and sponsors worldwide.
+Greenfly is a high‑performance content operations platform trusted by the world’s most iconic sports leagues, entertainment companies, and brands. It captures, organizes, and distributes short‑form digital media in real time, turning content into a line of revenue. The platform leverages AI‑powered tagging, automated workflows, and real‑time distribution to accelerate fan engagement and measurable returns.
 
-**Areas:** Company · ContentOperations · SportsTech · MediaPlatform · RealTime
+**Areas:** Company · Content · Media · Sports · Entertainment
 
 ## Greenfly on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for Greenfly is published on APIs.io rather than in this rep
 
 ### APIs (1)
 
-- [Greenfly API](https://apis.io/apis/greenfly/greenfly-api/) — Greenfly provides a high‑performance content operations platform for sports, entertainment, brands and live events.
+- [Greenfly API](https://apis.io/apis/greenfly/greenfly-api/) — Greenfly content operations platform API
 
 ### Published properties
 
@@ -92,23 +92,22 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.greenfly.com/)
-- [Documentation](https://www.greenfly.com/platform.html)
-- [Getting started](https://www.greenfly.com/get-greenfly.html)
 - [Security](https://hackerone.com/greenfly)
 - [Terms of service](https://www.greenfly.com/legal/terms.html)
-- [Privacy policy](https://www.greenfly.com/legal/privacy.html)
+- [Privacy policy](https://portal.greenfly.com/privacypolicy)
+- [Status](https://status.greenfly.com/)
 
 ## API Evangelist rating
 
-**Kin Score 17.9** — emerging · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 15.5** — emerging · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 9.5 |
-| Developer ergonomics | 31.0 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 9.5 |
 | Access clarity | 17.0 |
 
 **Agent readiness 0.0** — human-only
